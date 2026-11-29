@@ -2,6 +2,41 @@
 
 One section per run that changed the published mappings.
 
+## 2026-11-29
+
++5 new, -15 removed, ~1 changed
+
+### New mappings (5)
+
+- `37435` MARS (Mars the hippo) → `mars-4`
+- `37533` MAO (MAO) → `mao`
+- `39109` XNT (Neptune) → `neptune-privacy`
+- `41877` WMXN (Peso Mexicano (wMXN)) → `mexican-peso`
+- `42933` SPUSD (SPARK Token) → `spark-token`
+
+### Removed mappings (15)
+
+- `24543` PER (Perproject) → `per-project`
+- `26832` HACHI (Hachi) → `hachi`
+- `27872` TRUMP (MAGA (magamemecoin.com)) → `maga`
+- `32403` MAO (mao) → `mao`
+- `33648` TATE (Tate Terminal) → `tate-terminal`
+- `36103` NAILONG (Nailong) → `nailong`
+- `36751` WSOPH (Wrapped SOPH) → `wrapped-soph`
+- `36978` ECHO (Echo Protocol) → `echo-protocol`
+- `37756` CLOOTS (CryptoLoots) → `cryptoloots`
+- `38168` MTP (Multiple Network) → `multiple-network`
+- `38227` FUSAKA (Fusaka) → `fusaka`
+- `38357` AA (ARAI) → `arai`
+- `38507` GG (Knockout Games) → `knockout-games`
+- `38923` CBNB (Community of BNB) → `community-of-bnb`
+- `38954` HORSE (HORSE COIN) → `horse`
+
+### Confidence / method / flag changes (1)
+
+- `39611` flags: network_unmapped → many_to_one|network_unmapped
+
+
 ## 2026-11-28
 
 +10 new, -4 removed, ~2 changed
