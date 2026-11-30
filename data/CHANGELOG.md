@@ -2,6 +2,93 @@
 
 One section per run that changed the published mappings.
 
+## 2026-11-30
+
++9 new, -9 removed, ~52 changed
+
+### New mappings (9)
+
+- `4023` BTCB (Bitcoin BEP2) → `binance-bitcoin`
+- `8029` OXY (Oxygen) → `oxygen`
+- `14660` RTO (Reflecto) → `reflecto`
+- `24543` PER (Perproject) → `per-project`
+- `31522` SPURDO (SPURDO) → `spurdo-on-eth`
+- `31692` TRUMP (MAGA) → `maga`
+- `42943` BFI (BitFi (bitfi.one)) → `bitfi`
+- `42948` SOQ (Soqucoin) → `soqucoin`
+- `42953` $NINJACAT (NinjaCat (realninjacat.com)) → `ninjacat`
+
+### Removed mappings (9)
+
+- `8457` B20 (B20) → `b20`
+- `9200` REVO (Revomon) → `revomon-2`
+- `29547` MASA (Masa) → `masa-finance`
+- `30090` SCOTTY (Scotty The Ai) → `scottyai`
+- `32799` FUELX (Fuel) → `devour-2`
+- `34905` OXI (Oxbull) → `oxbull`
+- `37981` BABYETH (Baby Ethereum) → `baby-ethereum`
+- `41493` wSNDKx (Wrapped Sandisk Corporation Tokenized Stock (xStock)) → `wrapped-sandisk-corporation-xstock`
+- `42491` CRWVc (CoreWeave, Inc. Tokenized Stock (Coinbase)) → `coreweave-inc-coinbase-tokenized-stock`
+
+### cg_id changed (3)
+
+- `4206` WIN: `winklink-bsc` → `wink`
+- `7192` WBNB: `binance-coin-wormhole` → `wbnb`
+- `18852` USDC.e: `usd-coin-avalanche-bridged-usdc-e` → `bridged-usdc-polygon-pos-bridge`
+
+### Confidence / method / flag changes (49)
+
+- `4024` match_method: matched_contract_other_network → matched_contract; confidence: medium → high; flags: matched_contract_other_network|network_unmapped → -
+- `4036` match_method: matched_contract_other_network → matched_contract; confidence: medium → high; flags: matched_contract_other_network|network_unmapped → -
+- `4195` match_method: matched_name_symbol → matched_contract; flags: network_unmapped → -
+- `4687` flags: network_unmapped → -
+- `5007` flags: network_unmapped → -
+- `5161` match_method: matched_contract_other_network → matched_contract; confidence: medium → high; flags: matched_contract_other_network|network_unmapped → -
+- `5824` match_method: matched_contract → matched_contract_other_network; confidence: high → medium; flags: - → matched_contract_other_network|network_unmapped
+- `6264` match_method: matched_name_symbol → matched_contract; flags: network_unmapped → -
+- `8166` match_method: matched_name_symbol → matched_contract
+- `8335` match_method: matched_name_price → matched_contract; confidence: medium → high
+- `9008` match_method: matched_name_symbol → matched_contract
+- `10132` match_method: matched_name_symbol → matched_contract
+- `10622` match_method: matched_name_symbol → matched_contract
+- `11198` match_method: matched_name_symbol → matched_contract; flags: network_unmapped → -
+- `11212` match_method: matched_name_symbol → matched_contract
+- `11461` match_method: matched_name_symbol → matched_contract
+- `11541` match_method: matched_name_symbol → matched_contract
+- `11857` match_method: matched_name_symbol → matched_contract
+- `12319` match_method: matched_name_symbol → matched_contract
+- `13051` match_method: matched_name_symbol → matched_contract
+- `15563` match_method: matched_name_symbol → matched_contract
+- `17242` match_method: matched_name_symbol → matched_contract
+- `17464` match_method: matched_name_symbol → matched_contract
+- `17601` match_method: matched_name_symbol → matched_contract
+- `18662` match_method: matched_name_symbol → matched_contract
+- `19599` match_method: matched_name_symbol → matched_contract
+- `19743` match_method: matched_name_symbol → matched_contract
+- `20854` match_method: matched_contract_other_network → matched_contract; confidence: medium → high; flags: matched_contract_other_network → -
+- `24094` match_method: matched_name_symbol → matched_contract_other_network; confidence: high → medium; flags: - → matched_contract_other_network
+- `27417` match_method: matched_name_symbol → matched_contract
+- `28453` match_method: matched_name_symbol → matched_contract
+- `29207` match_method: matched_contract → matched_name_symbol
+- `30602` match_method: matched_name_symbol → matched_contract
+- `32088` match_method: matched_name_symbol → matched_contract
+- `32416` match_method: matched_contract → matched_name_symbol; flags: - → network_unmapped
+- `32498` match_method: matched_name_price → matched_contract; confidence: medium → high
+- `32503` match_method: matched_name_symbol → matched_contract
+- `33785` match_method: matched_contract → matched_name_symbol
+- `33841` match_method: matched_name_symbol → matched_contract
+- `35002` match_method: matched_name_symbol → matched_contract
+- `38455` match_method: matched_name_symbol → matched_contract
+- `38476` match_method: matched_name_symbol → matched_contract
+- `38501` match_method: matched_name_symbol → matched_contract
+- `39355` match_method: matched_name_price → matched_contract; confidence: medium → high
+- `39537` match_method: matched_name_symbol → matched_contract
+- `42394` match_method: matched_contract → matched_name_symbol
+- `42688` match_method: matched_name_symbol → matched_contract
+- `42798` flags: name_mismatch → many_to_one|name_mismatch
+- `42933` flags: symbol_mismatch → -
+
+
 ## 2026-11-29
 
 +5 new, -15 removed, ~1 changed
