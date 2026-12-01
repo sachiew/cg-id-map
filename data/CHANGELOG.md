@@ -2,6 +2,46 @@
 
 One section per run that changed the published mappings.
 
+## 2026-12-01
+
++6 new, -18 removed, ~2 changed
+
+### New mappings (6)
+
+- `27872` TRUMP (MAGA (magamemecoin.com)) → `maga`
+- `37248` SESH (Session Token) → `session-token`
+- `39625` HOOD (Robinhood Tokenized Stock (Hyperliquid)) → `robinhood-dinari-tokenized-stock`
+- `42543` NOWc (ServiceNow, Inc. Tokenized Stock (Coinbase)) → `servicenow-inc-coinbase-tokenized-stock`
+- `42954` GDLR (GDollar) → `gdollar`
+- `42955` SDLR (SDollar) → `sdollar`
+
+### Removed mappings (18)
+
+- `11529` GALO (Clube Atlético Mineiro Fan Token) → `clube-atletico-mineiro-fan-token`
+- `18005` KT (KingdomX) → `kingdomx`
+- `19148` ECOIN (Ecoin Finance) → `ecoin-finance`
+- `21089` CTG (CRYPTORG) → `cryptorg-token`
+- `24763` SPEPE (Saiyan PEPE) → `saiyan-pepe`
+- `26265` NIHAO (NiHao) → `nihao`
+- `29029` MYRA (Myra) → `myra`
+- `29949` VCAT (Vibing Cat) → `vibing-cat`
+- `30911` SNORT (SNORT) → `snort`
+- `31692` TRUMP (MAGA) → `maga`
+- `32689` AGETH (Kelp DAO's Airdrop Gain ETH) → `kelp-gain`
+- `34829` PEPEC (Pepe Clanker) → `pepe-clanker`
+- `35503` REGENT (Regent of the North Winds) → `regent`
+- `36640` VNX (VNX Community Hub) → `vnx`
+- `36896` VANTA (Vanta Network) → `proprietary-trading-network`
+- `38122` GOONER (Purgy Pengoon) → `purgy-pengoon`
+- `39622` GOOGL (Alphabet Tokenized Stock (Hyperliquid)) → `alphabet-dinari-tokenized-stock`
+- `40203` CRDO (Credo Technology Group Holding Ltd (Derivatives)) → `credo-technology-group-holding-ltd-ordinary-shares-robinhood-token`
+
+### Confidence / method / flag changes (2)
+
+- `21829` match_method: matched_contract → matched_name_symbol
+- `39611` flags: many_to_one|network_unmapped → network_unmapped
+
+
 ## 2026-11-30
 
 +9 new, -9 removed, ~52 changed
