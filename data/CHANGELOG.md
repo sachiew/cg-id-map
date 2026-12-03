@@ -2,6 +2,48 @@
 
 One section per run that changed the published mappings.
 
+## 2026-12-03
+
++7 new, -19 removed, ~2 changed
+
+### New mappings (7)
+
+- `37407` YNUSDX (ynUSD Max) → `ynusd-max`
+- `40203` CRDO (Credo Technology Group Holding Ltd (Derivatives)) → `credo-technology-group-holding-ltd-ordinary-shares-robinhood-token`
+- `42491` CRWVc (CoreWeave, Inc. Tokenized Stock (Coinbase)) → `coreweave-inc-coinbase-tokenized-stock`
+- `42549` BRK.Bc (Berkshire Hathaway Inc. Class B Tokenized Stock (Coinbase)) → `berkshire-hathaway-inc-class-b-coinbase-tokenized-stock`
+- `42950` MINIMAXB (Minimax Group Tokenized bStocks) → `minimax-bstocks-tokenized-stock`
+- `42951` TENCENTB (Tencent Holdings Tokenized bStocks) → `tencent-bstocks-tokenized-stock`
+- `42952` ZHIPUB (Z.AI Tokenized bStocks) → `z-ai-bstocks-tokenized-stock`
+
+### Removed mappings (19)
+
+- `4702` IDRT (Rupiah Token) → `rupiah-token`
+- `5794` PNT (pNetwork) → `pnetwork`
+- `6759` DUST (Nifty Wizards Dust) → `dust-2`
+- `8245` HYDRA (Hydra) → `hydra`
+- `15006` XMT (MetalSwap) → `metalswap`
+- `15035` KEYS (KEYS) → `keys-token`
+- `19259` lolcat (lolcat) → `lolcat-2`
+- `22039` ATC (Atlantis Coin®) → `atlantis-coin-2`
+- `26160` TOSHE (Toshe) → `valentine-floki`
+- `27220` NIX (NIX) → `nix`
+- `29084` PEPE (pepecoin on SOL) → `pepecoin-on-sol`
+- `31007` BIRDDOG (BIRDDOG) → `birddog`
+- `35359` BSOP (Bsop) → `bsop`
+- `37702` PVT (Punkvism) → `punkvism`
+- `38177` HOKK (Hokkaidu Inu) → `hokkaidu-inu-2`
+- `38630` DOP2 (Data Ownership Protocol 2) → `data-ownership-protocol-2`
+- `38796` AIN (AInalyst) → `ainalyst`
+- `42571` INFYc (Infosys Limited Tokenized Stock (Coinbase)) → `infosys-limited-coinbase-tokenized-stock`
+- `42706` SI (Super Inu (superinuerc20.vip)) → `super-inu-3`
+
+### Confidence / method / flag changes (2)
+
+- `21829` match_method: matched_name_symbol → matched_contract
+- `27872` flags: many_to_one|name_mismatch → name_mismatch
+
+
 ## 2026-12-01
 
 +6 new, -18 removed, ~2 changed
