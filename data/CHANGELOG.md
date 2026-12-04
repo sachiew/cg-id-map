@@ -2,6 +2,39 @@
 
 One section per run that changed the published mappings.
 
+## 2026-12-04
+
++7 new, -15 removed, ~0 changed
+
+### New mappings (7)
+
+- `8245` HYDRA (Hydra) → `hydra`
+- `9404` P3NGUIN (SpacePenguin) → `spacepenguin`
+- `39615` META (Meta Platforms Tokenized Stock (Hyperliquid)) → `meta-platforms-dinari-tokenized-stock`
+- `40030` ARCANE (Arcane) → `arcane-2`
+- `41954` ANTS (Antseed) → `antseed`
+- `42925` TTWOB (Take-Two Interactive Software, Inc Tokenized bStocks) → `take-two-interactive-software-bstocks-tokenized-stock`
+- `42949` TAGAI (tagSpace) → `tagspace`
+
+### Removed mappings (15)
+
+- `5221` HNS (Handshake) → `handshake`
+- `8136` WAXE (WAXE) → `waxe`
+- `9654` SKILL (CryptoBlades) → `cryptoblades`
+- `16121` WHALE (White Whale) → `whale-2`
+- `20143` HTO (Heavenland) → `heavenland-hto`
+- `20490` ROG (ROGin AI) → `rogin-ai`
+- `21576` BTCPAY (Bitcoin Pay) → `bitcoin-pay`
+- `23862` MAS (Massa) → `massa`
+- `29658` BLENDR (Blendr Network) → `blendr-network`
+- `31401` EAI (Eternal AI) → `eternalai`
+- `31704` PIRATE (Pirate Nation) → `pirate-token`
+- `31889` CHIPPY (Chippy) → `chippy`
+- `34283` JORGIE (Monkey Taken By Police) → `monkey-taken-by-police`
+- `37407` YNUSDX (ynUSD Max) → `ynusd-max`
+- `39088` ALMANAK (Almanak) → `almanak`
+
+
 ## 2026-12-03
 
 +7 new, -19 removed, ~2 changed
