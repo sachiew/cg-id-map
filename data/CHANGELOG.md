@@ -2,6 +2,35 @@
 
 One section per run that changed the published mappings.
 
+## 2026-12-05
+
++7 new, -11 removed, ~0 changed
+
+### New mappings (7)
+
+- `2136` ATL (ATLANT) → `atlantis-2`
+- `15803` ETH2X-FLI-P (ETH 2x Flexible Leverage Index (Polygon)) → `index-coop-eth-2x-flexible-leverage-index`
+- `27076` WTFUEL (Wrapped TFUEL) → `wrapped-tfuel`
+- `27077` WTHETA (Wrapped THETA) → `wrapped-theta`
+- `35542` TOKEN (Token.com) → `token`
+- `36170` CDCBTC (Crypto.com Wrapped BTC) → `crypto-com-wrapped-btc`
+- `39622` GOOGL (Alphabet Tokenized Stock (Hyperliquid)) → `alphabet-dinari-tokenized-stock`
+
+### Removed mappings (11)
+
+- `4258` XTM (MinoTari (Tari L1)) → `minotari`
+- `9404` P3NGUIN (SpacePenguin) → `spacepenguin`
+- `22264` OHO (Oho) → `oho-blockchain`
+- `23751` ARTY (Artyfact) → `artyfact`
+- `27872` TRUMP (MAGA (magamemecoin.com)) → `maga`
+- `30826` $MICRO (Micro GPT) → `micro-gpt`
+- `32499` IRO (Iro-Chan) → `iro-chan`
+- `33927` DANNY (Degen Danny) → `degen-danny`
+- `36663` YND (YieldNest) → `yieldnest`
+- `37746` BNS (BNS COIN) → `bns-token`
+- `42531` MSTU (T-Rex 2X Long MSTR Daily Target ETF (Derivatives)) → `t-rex-2x-long-mstr-daily-target-etf-dinari-tokenized-etf`
+
+
 ## 2026-12-04
 
 +7 new, -15 removed, ~0 changed
