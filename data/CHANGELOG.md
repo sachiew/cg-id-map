@@ -2,6 +2,29 @@
 
 One section per run that changed the published mappings.
 
+## 2026-12-06
+
++1 new, -11 removed, ~0 changed
+
+### New mappings (1)
+
+- `31692` TRUMP (MAGA) → `maga`
+
+### Removed mappings (11)
+
+- `19787` XRUN (XRUN) → `xrun`
+- `22129` ICSA (Icosa) → `icosa-eth`
+- `25679` XAI (XAI Corp) → `xai-corp`
+- `29635` EVO (Devomon) → `devomon`
+- `30346` WASD (WASD Studios) → `wasd-studios`
+- `33078` SUKI (SUKI) → `suki`
+- `34549` A1X (AI Nexus) → `ai-nexus`
+- `35720` HEU (Heurist AI) → `heurist`
+- `36228` GLDS (Glades) → `glades`
+- `39109` XNT (Neptune) → `neptune-privacy`
+- `42590` BILIc (Bilibili Inc. Tokenized Stock (Coinbase)) → `bilibili-inc-coinbase-tokenized-stock`
+
+
 ## 2026-12-05
 
 +7 new, -11 removed, ~0 changed
