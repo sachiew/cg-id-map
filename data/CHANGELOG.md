@@ -2,6 +2,34 @@
 
 One section per run that changed the published mappings.
 
+## 2026-12-07
+
++4 new, -9 removed, ~1 changed
+
+### New mappings (4)
+
+- `25013` EUSD (eUSD) → `eusd-27a558b0-8b5b-4225-a614-63539da936f4`
+- `28304` SPACEPI (SpacePi (ETH)) → `spacepi-token`
+- `42531` MSTU (T-Rex 2X Long MSTR Daily Target ETF (Derivatives)) → `t-rex-2x-long-mstr-daily-target-etf-dinari-tokenized-etf`
+- `42541` IMD6900 (Identity.md 6900) → `identity-md-6900`
+
+### Removed mappings (9)
+
+- `1503` JUP (Jupiter) → `jupiter`
+- `24543` PER (Perproject) → `per-project`
+- `31162` BDAG (BlockDAG Network) → `blockdag`
+- `33101` EGP (Eigenpie) → `eigenpie`
+- `35131` QUAIN (QUAIN) → `quain`
+- `38649` LSCAT (Light Speed Cat V2) → `light-speed-cat`
+- `38977` DANKDOGE (Dank Doge) → `dank-doge-2`
+- `39148` JOBS (x402jobs) → `x402jobs`
+- `39438` KABOSU (X Meme Dog) → `x-meme-dog`
+
+### Confidence / method / flag changes (1)
+
+- `19034` flags: matched_contract_other_network → many_to_one|matched_contract_other_network
+
+
 ## 2026-12-06
 
 +1 new, -11 removed, ~0 changed
