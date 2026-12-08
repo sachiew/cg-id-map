@@ -2,6 +2,33 @@
 
 One section per run that changed the published mappings.
 
+## 2026-12-08
+
++4 new, -8 removed, ~1 changed
+
+### New mappings (4)
+
+- `31162` BDAG (BlockDAG Network) → `blockdag`
+- `41984` SHRUB (Lil' Shrub) → `lil-shrub`
+- `43002` NVD (GraniteShares 2x Short NVDA Daily ETF (Derivatives)) → `graniteshares-etf-trust-graniteshares-2x-short-nvda-daily-etf-dinari-tokenized-etf`
+- `43005` NODAL (NodalWaves) → `nodalwaves`
+
+### Removed mappings (8)
+
+- `3933` SWIFT (SwiftCash) → `swiftcash`
+- `12153` KURO (Kurobi) → `kurobi`
+- `25013` EUSD (eUSD) → `eusd-27a558b0-8b5b-4225-a614-63539da936f4`
+- `31055` TICS (Qubetics) → `qubetics`
+- `36480` AIX9 (AthenaX9) → `athenax9`
+- `36551` PETUNIA (Petunia) → `petunia-2`
+- `39414` KNT (KayakNet) → `kayaknet`
+- `40028` EFUN (Eagle Fun (eagleworld.fun)) → `eagle-fun`
+
+### Confidence / method / flag changes (1)
+
+- `42798` flags: many_to_one|name_mismatch → name_mismatch
+
+
 ## 2026-12-07
 
 +4 new, -9 removed, ~1 changed
