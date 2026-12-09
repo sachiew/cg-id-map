@@ -2,6 +2,41 @@
 
 One section per run that changed the published mappings.
 
+## 2026-12-09
+
++4 new, -15 removed, ~2 changed
+
+### New mappings (4)
+
+- `8495` ID (Everest) → `everid`
+- `36228` GLDS (Glades) → `glades`
+- `42982` STRN (Saturn (saturn.credit)) → `saturn`
+- `42996` USDA (Atlantis USD) → `atlantis-usd`
+
+### Removed mappings (15)
+
+- `23694` CLOUD (CRYPTO CLOUD) → `crypto-clouds`
+- `24686` IOT (Helium IOT) → `helium-iot`
+- `28910` CKETH (Chain-key Ethereum) → `chain-key-ethereum`
+- `28967` EXE (Windoge98) → `windoge98`
+- `29010` PHASMA (PHASMA) → `dogfinity-2`
+- `29104` DCD (DecideAI) → `modclub`
+- `31296` GOLDAO (GOLDAO) → `gold-dao`
+- `31667` GHOST (IC GHOST) → `ic-ghost`
+- `31741` ICS (ICPSwap Token) → `icpswap-token`
+- `33308` BOB (BOB) → `bob-3`
+- `33309` BURN (MSQ Cycle Burn) → `msq-cycle-burn`
+- `34268` GLDT (GLDT) → `gold-token`
+- `35021` IONA (Iona by Virtuals) → `iona-by-virtuals`
+- `40011` BINI (Binibit) → `binibit`
+- `42564` VALEc (Vale S.A. Tokenized Stock (Coinbase)) → `vale-s-a-coinbase-tokenized-stock`
+
+### Confidence / method / flag changes (2)
+
+- `28674` match_method: matched_contract → matched_name_symbol
+- `42798` flags: name_mismatch → many_to_one|name_mismatch
+
+
 ## 2026-12-08
 
 +4 new, -8 removed, ~1 changed
