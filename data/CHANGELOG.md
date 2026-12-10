@@ -2,6 +2,32 @@
 
 One section per run that changed the published mappings.
 
+## 2026-12-10
+
++2 new, -7 removed, ~2 changed
+
+### New mappings (2)
+
+- `8136` WAXE (WAXE) → `waxe`
+- `36640` VNX (VNX Community Hub) → `vnx`
+
+### Removed mappings (7)
+
+- `122` POT (PotCoin) → `potcoin`
+- `6511` STRONG (Strong) → `strong`
+- `15830` GMR (GAMER) → `gamer`
+- `25139` PEPECHAIN (PEPE Chain) → `pepe-chain`
+- `30713` DEEPAI (DeepBot) → `deep-whales-ai`
+- `38922` ANY (Anyspend) → `anyspend`
+- `40643` preSPCX (SpaceX 
+Pre-IPO stock (Republic)) → `spacex-republic-pre-ipo`
+
+### Confidence / method / flag changes (2)
+
+- `42798` flags: many_to_one|name_mismatch → name_mismatch
+- `42982` flags: name_mismatch → -
+
+
 ## 2026-12-09
 
 +4 new, -15 removed, ~2 changed
