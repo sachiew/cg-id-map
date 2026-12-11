@@ -2,6 +2,40 @@
 
 One section per run that changed the published mappings.
 
+## 2026-12-11
+
++9 new, -8 removed, ~3 changed
+
+### New mappings (9)
+
+- `3854` FUND (Unification) → `unification`
+- `27872` TRUMP (MAGA (magamemecoin.com)) → `maga`
+- `29084` PEPE (pepecoin on SOL) → `pepecoin-on-sol`
+- `40223` JMDT (Jupiter Meta Data Token) → `jupiter-meta-data-token`
+- `42460` GMEc (GameStop Corp. Tokenized Stock (Coinbase)) → `gamestop-corp-coinbase-tokenized-stock`
+- `42598` CMG (Chipotle Mexican Grill Inc (Backpack)) → `chipotle-mexican-grill-inc-robinhood-token`
+- `42998` ZHONGJIB (Zhongji Innolight Tokenized bStocks) → `zhongji-innolight-bstocks-tokenized-stock`
+- `42999` XIAOMIB (Xiaomi Tokenized bStocks) → `xiaomi-bstocks-tokenized-stock`
+- `43000` COSTB (Costco Tokenized bStocks) → `costco-bstocks-tokenized-stock`
+
+### Removed mappings (8)
+
+- `7588` GSWAP (Gameswap) → `gameswap-org`
+- `15893` RBC (Ruby Coin) → `ruby-coin`
+- `19004` IRENA (Irena Coin Apps) → `irena-green-energy`
+- `31692` TRUMP (MAGA) → `maga`
+- `32045` CHWY (CHEWY) → `chewy`
+- `34050` PARADOX (Paradox (the-base-paradox.com)) → `paradox-3`
+- `36778` TAP (The America Party) → `the-america-party`
+- `40530` LBM (Litebeam) → `litebeam`
+
+### Confidence / method / flag changes (3)
+
+- `20641` flags: - → many_to_one
+- `40861` match_method: matched_contract → matched_name_symbol
+- `42688` match_method: matched_contract → matched_name_symbol
+
+
 ## 2026-12-10
 
 +2 new, -7 removed, ~2 changed
