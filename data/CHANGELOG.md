@@ -2,6 +2,31 @@
 
 One section per run that changed the published mappings.
 
+## 2026-12-12
+
++0 new, -13 removed, ~1 changed
+
+### Removed mappings (13)
+
+- `3854` FUND (Unification) → `unification`
+- `16893` CMFI (Compendium) → `compendium-fi`
+- `17145` LOKA (League of Kingdoms Arena) → `league-of-kingdoms`
+- `25926` GMFAM (GMFAM) → `gmfam`
+- `29731` WHOREN (elizabath whoren) → `elizabath-whoren`
+- `30191` MOON (MOON INU) → `moon-inu`
+- `30220` ROCK (BLACK ROCK) → `just-a-black-rock-on-base`
+- `31290` WBS (White Boy Summer) → `white-boy-summer`
+- `32985` NEIRO (Neiro on Tron) → `neiro-on-tron`
+- `34901` VIRTU (Virtu by Virtuals) → `virtu`
+- `35607` MEMHASH (Memhash) → `memhash`
+- `41877` WMXN (Peso Mexicano (wMXN)) → `mexican-peso`
+- `42635` USDN (Nova USD) → `nova-usd`
+
+### Confidence / method / flag changes (1)
+
+- `27872` flags: many_to_one|name_mismatch → name_mismatch
+
+
 ## 2026-12-11
 
 +9 new, -8 removed, ~3 changed
