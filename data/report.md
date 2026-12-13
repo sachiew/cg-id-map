@@ -1,15 +1,15 @@
 # CMC → CoinGecko mapping report
 
-Generated: 2026-12-12T18:27:35Z
+Generated: 2026-12-13T17:56:55Z
 
 ## Match rate
 
 | scope | accepted |
 |---|---:|
-| all | 6023/7718 (78.04%) |
+| all | 6011/7708 (77.98%) |
 | top 100 by CMC rank | 100/100 (100.00%) |
-| top 1,000 by CMC rank | 977/1000 (97.70%) |
-| top 5,000 by CMC rank | 4456/5000 (89.12%) |
+| top 1,000 by CMC rank | 978/1000 (97.80%) |
+| top 5,000 by CMC rank | 4453/5001 (89.04%) |
 
 ## Gold set
 
@@ -22,17 +22,17 @@ Precision: 34/34 (100.0%)
 
 | value | count |
 |---|---:|
-| accepted | 6023 |
-| unmatched | 1088 |
-| ambiguous | 485 |
+| accepted | 6011 |
+| unmatched | 1093 |
+| ambiguous | 482 |
 | flagged | 122 |
 
 ### By method
 
 | value | count |
 |---|---:|
-| matched_contract | 5406 |
-| matched_name_symbol | 520 |
+| matched_contract | 5395 |
+| matched_name_symbol | 519 |
 | matched_name_price | 55 |
 | matched_contract_other_network | 40 |
 | override | 2 |
@@ -41,21 +41,21 @@ Precision: 34/34 (100.0%)
 
 | value | count |
 |---|---:|
-| high | 5928 |
+| high | 5916 |
 | medium | 95 |
 
 ### By flag
 
 | value | count |
 |---|---:|
-| name_mismatch | 1712 |
-| ambiguous_multiple_candidates | 609 |
+| name_mismatch | 1709 |
+| ambiguous_multiple_candidates | 607 |
 | symbol_mismatch | 141 |
-| price_discrepancy | 123 |
+| price_discrepancy | 121 |
 | network_unmapped | 61 |
 | matched_contract_other_network | 44 |
-| many_to_one | 33 |
-| mcap_discrepancy | 27 |
+| many_to_one | 34 |
+| mcap_discrepancy | 26 |
 | no_market_data | 15 |
 
 ## Networks

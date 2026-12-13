@@ -2,6 +2,37 @@
 
 One section per run that changed the published mappings.
 
+## 2026-12-13
+
++4 new, -16 removed, ~0 changed
+
+### New mappings (4)
+
+- `12054` MDF (MatrixETF) → `matrixetf`
+- `23637` JADE (DeFi Kingdoms JADE) → `jade`
+- `24543` PER (Perproject) → `per-project`
+- `37407` YNUSDX (ynUSD Max) → `ynusd-max`
+
+### Removed mappings (16)
+
+- `5375` HBD (Hive Dollar) → `hive_dollar`
+- `9562` CLS (Coldstack) → `coldstack`
+- `26036` BIAO (Biaocoin) → `biaocoin`
+- `27793` STUSDT (Staked USDT) → `staked-usdt`
+- `29688` stAVAX (Hypha Staked AVAX) → `gogopool-ggavax`
+- `33841` EYWA (EYWA) → `eywa`
+- `34828` SAVE (Save) → `save`
+- `35542` TOKEN (Token.com) → `token`
+- `36025` POPG (POPG) → `popg`
+- `36881` VIBE (Vibe Cat (Jupiter Studio)) → `vibe-cat-3`
+- `38142` ABE (Abe) → `abe-2`
+- `39690` AORA (AtlasOra) → `atlasora`
+- `39879` STAY (STAYNEX) → `staynex`
+- `40001` DAD (DADCOIN) → `dadcoin`
+- `40057` STACCANA (Solana Fork Staccana) → `solana-fork-staccana`
+- `40244` ATKRon (Atkore Tokenized Stock (Ondo)) → `atkore-ondo-tokenized`
+
+
 ## 2026-12-12
 
 +0 new, -13 removed, ~1 changed
