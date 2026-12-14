@@ -2,6 +2,39 @@
 
 One section per run that changed the published mappings.
 
+## 2026-12-14
+
++3 new, -13 removed, ~3 changed
+
+### New mappings (3)
+
+- `33274` PUPPETH (Puppeth) → `puppeth`
+- `39109` XNT (Neptune) → `neptune-privacy`
+- `42979` USDB (Blockchain USD) → `blockchain-usd`
+
+### Removed mappings (13)
+
+- `28971` MICKEY (Steamboat Willie) → `steamboat-willie`
+- `29191` MXM (MAXX AI) → `mixmob`
+- `29383` GIGA (GigaChadGPT) → `gigachadgpt`
+- `30390` SVPN (Shadow Node) → `shadow-node`
+- `33247` TERMINUS (Terminus) → `terminus-3`
+- `34650` SERAPH (Seraph by Virtuals) → `seraph-by-virtuals`
+- `36337` DON (Salamanca) → `salamanca`
+- `37741` TBLLX (TBLL tokenized ETF (xStock)) → `tbll-xstock`
+- `39149` SUPERCYCLE (Crypto SuperCycle) → `crypto-supercycle`
+- `40036` B4 (Build4) → `build4`
+- `42381` SECZ (Securitize Corp (Derivatives)) → `securitize-corp`
+- `42402` ORE (Hollowfall) → `hollowfall`
+- `42585` PDDc (PDD Holdings Inc. Tokenized Stock (Coinbase)) → `pdd-holdings-inc-coinbase-tokenized-stock`
+
+### Confidence / method / flag changes (3)
+
+- `39356` flags: name_mismatch → -
+- `39611` flags: network_unmapped → many_to_one|network_unmapped
+- `42606` match_method: matched_contract → matched_name_symbol
+
+
 ## 2026-12-13
 
 +4 new, -16 removed, ~0 changed
