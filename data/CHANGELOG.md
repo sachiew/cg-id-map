@@ -2,6 +2,47 @@
 
 One section per run that changed the published mappings.
 
+## 2026-12-15
+
++7 new, -18 removed, ~2 changed
+
+### New mappings (7)
+
+- `4258` XTM (MinoTari (Tari L1)) → `minotari`
+- `22039` ATC (Atlantis Coin®) → `atlantis-coin-2`
+- `31929` NCAT (Neuracat) → `neuracat`
+- `34033` BNTY (Bounty) → `bounty-3`
+- `42381` SECZ (Securitize Corp (Derivatives)) → `securitize-corp`
+- `42797` GEN (GenLayer) → `genlayer`
+- `43057` FINE (This is fine (fine.fun)) → `this-is-fine-3`
+
+### Removed mappings (18)
+
+- `8419` APYS (APYSwap) → `apyswap`
+- `9191` OCC (Occam.Fi) → `occamfi`
+- `10831` MIMO (Mimo Governance Token) → `mimo-parallel-governance-token`
+- `11202` TOKE (Tokemak) → `tokemak`
+- `11421` TAUR (Marnotaur) → `marnotaur`
+- `14660` RTO (Reflecto) → `reflecto`
+- `17607` FURY (Engines of Fury) → `engines-of-fury`
+- `26744` FUSDC (Fluid USDC) → `fluid-usdc`
+- `27717` BALD (Bald) → `bald`
+- `27922` SHIA (Shiba Saga) → `shiba-saga`
+- `32314` MILKBAG (MILKBAG) → `milkbag`
+- `34892` CALLS (OnlyCalls by Virtuals) → `onlycalls-by-virtuals`
+- `38362` NIZA (Niza Global) → `niza-global-2`
+- `38818` SWC (Stand With Crypto Fund) → `stand-with-crypto-fund`
+- `39324` DOM (Dominion) → `dominion`
+- `39589` AVLT (Altura) → `altura-2`
+- `40732` XLK (State Street Technology Sector Tokenized ETF (Robinhood)) → `state-street-technology-select-sector-spdr-etf-robinhood-tokenized-stock`
+- `41688` wTSMx (Wrapped TSMC Tokenized Stock (xStock)) → `wrapped-tsmc-xstock`
+
+### Confidence / method / flag changes (2)
+
+- `39611` flags: many_to_one|network_unmapped → network_unmapped
+- `42688` match_method: matched_name_symbol → matched_contract
+
+
 ## 2026-12-14
 
 +3 new, -13 removed, ~3 changed
