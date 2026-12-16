@@ -2,6 +2,32 @@
 
 One section per run that changed the published mappings.
 
+## 2026-12-16
+
++2 new, -9 removed, ~1 changed
+
+### New mappings (2)
+
+- `1503` JUP (Jupiter) → `jupiter`
+- `39504` XLK (State Street Technology Select Sector SPDR ETF (Derivatives)) → `state-street-technology-select-sector-spdr-etf-robinhood-tokenized-stock`
+
+### Removed mappings (9)
+
+- `45` CSC (CasinoCoin) → `casinocoin`
+- `23037` HIFI (Hifi Finance) → `hifi-finance`
+- `29043` MTC (Moonft) → `moonft`
+- `31313` PROOF (PROOF) → `proof-platform`
+- `33622` BRO (Bro the cat) → `bro-the-cat`
+- `34866` KEKE (KEKE Terminal) → `keke-terminal`
+- `35302` VOLTX (VolatilityX) → `volatilityx`
+- `35313` MXNBC (Rekt Burgundy by Virtuals) → `rekt-burgundy-by-virtuals`
+- `38607` BABYASTER (Baby Aster) → `baby-aster`
+
+### Confidence / method / flag changes (1)
+
+- `40861` match_method: matched_name_symbol → matched_contract
+
+
 ## 2026-12-15
 
 +7 new, -18 removed, ~2 changed
