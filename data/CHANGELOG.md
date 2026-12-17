@@ -2,6 +2,38 @@
 
 One section per run that changed the published mappings.
 
+## 2026-12-17
+
++6 new, -11 removed, ~1 changed
+
+### New mappings (6)
+
+- `11202` TOKE (Tokemak) → `tokemak`
+- `15893` RBC (Ruby Coin) → `ruby-coin`
+- `30220` ROCK (BLACK ROCK) → `just-a-black-rock-on-base`
+- `36103` NAILONG (Nailong) → `nailong`
+- `42742` SNOWc (Snowflake Inc. Tokenized Stock (Coinbase)) → `snowflake-inc-coinbase-tokenized-stock`
+- `42764` ADBEc (Adobe Inc. Tokenized Stock (Coinbase)) → `adobe-inc-coinbase-tokenized-stock`
+
+### Removed mappings (11)
+
+- `1503` JUP (Jupiter) → `jupiter`
+- `2136` ATL (ATLANT) → `atlantis-2`
+- `8162` AME (AME Chain) → `amepay`
+- `8282` KOIN (Koinos) → `koinos`
+- `31959` SCRAT (Scrat) → `scrat`
+- `32215` SYK (Stryke) → `stryke`
+- `35405` LTP (Listapie) → `listapie`
+- `36414` CANDLE (Candle TV) → `candle-tv`
+- `36501` BUDDY (Creator Buddy) → `creator-buddy`
+- `38510` TIMELESS (Timeless) → `timeless-2`
+- `39568` XPASS (X-PASS) → `x-pass`
+
+### Confidence / method / flag changes (1)
+
+- `42688` match_method: matched_contract → matched_name_symbol
+
+
 ## 2026-12-16
 
 +2 new, -9 removed, ~1 changed
