@@ -2,6 +2,45 @@
 
 One section per run that changed the published mappings.
 
+## 2026-12-18
+
++12 new, -10 removed, ~3 changed
+
+### New mappings (12)
+
+- `22264` OHO (Oho) → `oho-blockchain`
+- `29949` VCAT (Vibing Cat) → `vibing-cat`
+- `35386` AO (AO) → `ao-computer`
+- `41011` KUAIx (Kuaishou Technology Tokenized Stock (xStock)) → `kuaishou-technology-xstock`
+- `41063` MEITx (Meituan Tokenized Stock (xStock)) → `meituan-xstock`
+- `43054` RATS (RATS) → `rats-2`
+- `43065` BYDB (BYD  Tokenized bStocks) → `byd-company-bstocks-tokenized-stock`
+- `43066` POPMARTB (Pop Mart  Tokenized bStocks) → `pop-mart-international-group-bstocks-tokenized-stock`
+- `43067` GIGADEVB (GigaDevice Tokenized bStocks) → `gigadevice-semiconductor-bstocks-tokenized-stock`
+- `43082` DISx (Walt Disney tokenized stock (xStock)) → `the-walt-disney-xstock`
+- `43083` DJTx (Trump Media & Technology Group tokenized stock (xStock)) → `trump-media-technology-group-xstock`
+- `43084` ILMNx (Illumina tokenized stock (xStock)) → `illumina-xstock`
+
+### Removed mappings (10)
+
+- `99` VTC (Vertcoin) → `vertcoin`
+- `26680` NTRN (Neutron) → `neutron-3`
+- `28304` SPACEPI (SpacePi (ETH)) → `spacepi-token`
+- `31267` UTYAB (UTYABSWAP) → `utya-black`
+- `33668` SPX2.0 (SPX6900 2.0) → `spx6900-2-0`
+- `38383` OUTLAW (OUTLAW Crypto Games) → `outlaw-crypto-games`
+- `39615` META (Meta Platforms Tokenized Stock (Hyperliquid)) → `meta-platforms-dinari-tokenized-stock`
+- `39619` AMZN (Amazon Tokenized Stock (Hyperliquid)) → `amazon-dinari-tokenized-stock`
+- `39678` ARSE (ARSe Digital) → `arse-digital`
+- `40873` BOT (BOT Chain) → `bot`
+
+### Confidence / method / flag changes (3)
+
+- `19034` flags: many_to_one|matched_contract_other_network → matched_contract_other_network
+- `33788` match_method: matched_contract → matched_name_symbol
+- `40223` match_method: matched_name_symbol → matched_contract
+
+
 ## 2026-12-17
 
 +6 new, -11 removed, ~1 changed
