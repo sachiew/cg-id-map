@@ -2,6 +2,35 @@
 
 One section per run that changed the published mappings.
 
+## 2026-12-19
+
++1 new, -13 removed, ~1 changed
+
+### New mappings (1)
+
+- `2136` ATL (ATLANT) → `atlantis-2`
+
+### Removed mappings (13)
+
+- `9720` LAT (PlatON) → `platon-network`
+- `10277` TRONPAD (TRONPAD) → `tronpad`
+- `13286` CORGI (CorgiCoin) → `corgicoin`
+- `19205` SIFU (Sifu Vision) → `sifu-vision-2`
+- `30157` BOBAOPPA (Bobaoppa) → `boba-oppa`
+- `30447` SPDR (Spiderswap) → `spiderswap`
+- `37531` IMAGINE (IMAGINE) → `imagine-2`
+- `38895` FOG (FogSwap) → `fogswap`
+- `42531` MSTU (T-Rex 2X Long MSTR Daily Target ETF (Derivatives)) → `t-rex-2x-long-mstr-daily-target-etf-dinari-tokenized-etf`
+- `42544` BIDUc (Baidu, Inc. Tokenized Stock (Coinbase)) → `baidu-inc-coinbase-tokenized-stock`
+- `42573` ULc (Unilever Plc Tokenized Stock (Coinbase)) → `unilever-plc-coinbase-tokenized-stock`
+- `42574` SEc (Sea Limited Tokenized Stock (Coinbase)) → `sea-limited-coinbase-tokenized-stock`
+- `42591` HSAIc (Hesai Group Tokenized Stock (Coinbase)) → `hesai-group-coinbase-tokenized-stock`
+
+### Confidence / method / flag changes (1)
+
+- `39542` flags: many_to_one → -
+
+
 ## 2026-12-18
 
 +12 new, -10 removed, ~3 changed
