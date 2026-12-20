@@ -2,6 +2,27 @@
 
 One section per run that changed the published mappings.
 
+## 2026-12-20
+
++1 new, -9 removed, ~0 changed
+
+### New mappings (1)
+
+- `9720` LAT (PlatON) → `platon-network`
+
+### Removed mappings (9)
+
+- `13606` GBD (Great Bounty Dealer) → `great-bounty-dealer`
+- `16330` EGG (Chikn Egg) → `chikn-egg`
+- `17088` FEED (chikn feed) → `chikn-feed`
+- `19184` WFUSE (Wrapped Fuse) → `wrapped-fuse`
+- `23637` JADE (DeFi Kingdoms JADE) → `jade`
+- `24543` PER (Perproject) → `per-project`
+- `33148` ABDS (ABDS Token) → `abds-token`
+- `37407` YNUSDX (ynUSD Max) → `ynusd-max`
+- `42555` NIOc (NIO Inc. Tokenized Stock (Coinbase)) → `nio-inc-coinbase-tokenized-stock`
+
+
 ## 2026-12-19
 
 +1 new, -13 removed, ~1 changed
