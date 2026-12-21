@@ -2,6 +2,37 @@
 
 One section per run that changed the published mappings.
 
+## 2026-12-21
+
++4 new, -12 removed, ~1 changed
+
+### New mappings (4)
+
+- `24543` PER (Perproject) → `per-project`
+- `31948` WVTRS (Vitreus) → `vitreus`
+- `36896` VANTA (Vanta Network) → `proprietary-trading-network`
+- `42531` MSTU (T-Rex 2X Long MSTR Daily Target ETF (Derivatives)) → `t-rex-2x-long-mstr-daily-target-etf-dinari-tokenized-etf`
+
+### Removed mappings (12)
+
+- `9720` LAT (PlatON) → `platon-network`
+- `12054` MDF (MatrixETF) → `matrixetf`
+- `21768` HOICHI (Hoichi) → `hoichi`
+- `25822` AIT (AiMalls) → `aimalls`
+- `29541` BABYTRUMP (Baby Trump (BSC)) → `baby-trump-bsc`
+- `36387` $WSOD (World Series of Degens) → `world-series-of-degens`
+- `37338` TAC (TAC Protocol) → `tac`
+- `37654` SUSD1+ (Lorenzo staked USD1+) → `staked-usd1`
+- `39622` GOOGL (Alphabet Tokenized Stock (Hyperliquid)) → `alphabet-dinari-tokenized-stock`
+- `42329` MAXI (Maxi) → `unilend-finance`
+- `42572` LIc (Li Auto Inc. Tokenized Stock (Coinbase)) → `li-auto-inc-coinbase-tokenized-stock`
+- `42586` NVOc (Novo Nordisk A/S Tokenized Stock (Coinbase)) → `novo-nordisk-a-s-coinbase-tokenized-stock`
+
+### Confidence / method / flag changes (1)
+
+- `29212` match_method: matched_contract → matched_name_price; confidence: high → medium; flags: - → name_mismatch
+
+
 ## 2026-12-20
 
 +1 new, -9 removed, ~0 changed
