@@ -2,6 +2,33 @@
 
 One section per run that changed the published mappings.
 
+## 2026-12-22
+
++2 new, -14 removed, ~0 changed
+
+### New mappings (2)
+
+- `25796` JW (Jasan Wellness) → `jasan-wellness`
+- `42988` LIQUIDV (LiquidV) → `liquidv`
+
+### Removed mappings (14)
+
+- `2136` ATL (ATLANT) → `atlantis-2`
+- `8495` ID (Everest) → `everid`
+- `12468` EQ (Equilibrium Games) → `equilibrium`
+- `15893` RBC (Ruby Coin) → `ruby-coin`
+- `29405` BAOS (BaoBaoSol) → `baobaosol`
+- `30422` KOIN (Fishkoin) → `fishkoin`
+- `31626` SCHRODI (Schrödi) → `schrodi`
+- `33453` PAC (America Pac) → `america-pac`
+- `37629` QTC (Qubitcoin (superquantum.io/qubitcoin)) → `qubitcoin-2`
+- `39616` MSFT (Microsoft Tokenized Stock (Hyperliquid)) → `microsoft-dinari-tokenized-stock`
+- `40203` CRDO (Credo Technology Group Holding Ltd (Derivatives)) → `credo-technology-group-holding-ltd-ordinary-shares-robinhood-token`
+- `40834` NRV (Nerve Protocol) → `nerve-2`
+- `41050` TCENTx (Tencent Tokenized Stock (xStock)) → `tencent-xstock`
+- `41985` EMBER (ember) → `ember-4`
+
+
 ## 2026-12-21
 
 +4 new, -12 removed, ~1 changed
