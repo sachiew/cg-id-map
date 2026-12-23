@@ -2,6 +2,38 @@
 
 One section per run that changed the published mappings.
 
+## 2026-12-23
+
++7 new, -9 removed, ~2 changed
+
+### New mappings (7)
+
+- `32625` FUKU (Fuku-Kun) → `fuku-kun`
+- `37629` QTC (Qubitcoin (superquantum.io/qubitcoin)) → `qubitcoin-2`
+- `38604` HARIKO (Inu Hariko) → `inu-hariko`
+- `39622` GOOGL (Alphabet Tokenized Stock (Hyperliquid)) → `alphabet-dinari-tokenized-stock`
+- `40002` GD (Golden Dragon) → `golden-dragon`
+- `41050` TCENTx (Tencent Tokenized Stock (xStock)) → `tencent-xstock`
+- `43094` OXYx (Occidental Petroleum tokenized stock (xStock)) → `occidental-petroleum-xstock`
+
+### Removed mappings (9)
+
+- `4258` XTM (MinoTari (Tari L1)) → `minotari`
+- `5198` CTC (Creditcoin) → `creditcoin-2`
+- `16948` MSTR (Monsterra (MSTR)) → `monsterra`
+- `29526` NWS (Nodewaves) → `nodewaves`
+- `33274` PUPPETH (Puppeth) → `puppeth`
+- `35251` AION (AION 5100) → `aion-5100`
+- `36103` NAILONG (Nailong) → `nailong`
+- `38396` ABSTER (Abster) → `abster`
+- `39625` HOOD (Robinhood Tokenized Stock (Hyperliquid)) → `robinhood-dinari-tokenized-stock`
+
+### Confidence / method / flag changes (2)
+
+- `33788` match_method: matched_name_symbol → matched_contract
+- `38981` flags: - → name_mismatch
+
+
 ## 2026-12-22
 
 +2 new, -14 removed, ~0 changed
