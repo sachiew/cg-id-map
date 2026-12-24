@@ -2,6 +2,45 @@
 
 One section per run that changed the published mappings.
 
+## 2026-12-24
+
++14 new, -9 removed, ~2 changed
+
+### New mappings (14)
+
+- `1503` JUP (Jupiter) → `jupiter`
+- `2136` ATL (ATLANT) → `atlantis-2`
+- `4258` XTM (MinoTari (Tari L1)) → `minotari`
+- `31313` PROOF (PROOF) → `proof-platform`
+- `32215` SYK (Stryke) → `stryke`
+- `33622` BRO (Bro the cat) → `bro-the-cat`
+- `36103` NAILONG (Nailong) → `nailong`
+- `36656` PEPECASH (PEPECASH) → `pepecash-2`
+- `38510` TIMELESS (Timeless) → `timeless-2`
+- `40203` CRDO (Credo Technology Group Holding Ltd (Derivatives)) → `credo-technology-group-holding-ltd-ordinary-shares-robinhood-token`
+- `40855` KHACN (KharYsma Coins) → `kharysma-coins`
+- `43085` KUAISHOUB (Kuaishou Technology Tokenized bStocks) → `kuaishou-technology-bstocks-tokenized-stock`
+- `43086` NVDLB (GraniteShares 2x Long NVDA ETF Tokenized bStocks) → `graniteshares-2x-long-nvda-etf-bstocks-tokenized-stock`
+- `43087` MEITUANB (Meituan Tokenized bStocks) → `meituan-bstocks-tokenized-stock`
+
+### Removed mappings (9)
+
+- `22794` CANDY (Bored Candy City) → `bored-candy-city`
+- `27663` WSTUSDT (wstUSDT) → `wrapped-staked-usdt`
+- `28078` BSX (BaseX) → `basex`
+- `32773` wzkCRO (Wrapped zkCRO) → `wrapped-zkcro`
+- `35458` asUSDF (Aster asUSDF) → `astherus-staked-usdf`
+- `35632` OFT (ONFA) → `onfa`
+- `36136` BYB (BiorLabs) → `biorbank`
+- `39374` PREDIC (PredicTools) → `predictools`
+- `42578` WRDc (WeRide Inc. Tokenized Stock (Coinbase)) → `weride-inc-coinbase-tokenized-stock`
+
+### cg_id changed (2)
+
+- `11082` ARENA: `arena-token` → `arena-2`
+- `42805` DYPE: `dype` → `dype-2`
+
+
 ## 2026-12-23
 
 +7 new, -9 removed, ~2 changed

@@ -1,11 +1,11 @@
 cmc_platform_id,cmc_platform_name,cmc_platform_slug,cmc_chain_id,token_count,cg_platform_id,suggested_cg_platform_id,chain_identifier,status,method,confidence,overlap_count,overlap_share,runner_up,runner_up_count,name_score,note
-1,Ethereum,ethereum,1,2141,ethereum,ethereum,1,accepted,chain_id+overlap,high,1799,0.8403,binance-smart-chain,141,100.0,
+1,Ethereum,ethereum,1,2142,ethereum,ethereum,1,accepted,chain_id+overlap,high,1800,0.8403,binance-smart-chain,141,100.0,
 2,Tron10,tron,,2,,tron,,needs_review,,low,2,1.0000,,0,80.0,only 2 shared addresses (< 20)
 3,Vaulta,vaulta,,3,,eos,,needs_review,,low,1,0.3333,,0,0.0,only 1 shared addresses (< 20)
 4,Neo,neo,,4,,neo,,needs_review,,low,1,0.2500,,0,100.0,only 1 shared addresses (< 20)
 8,Chiliz Legacy Chain,chiliz,,1,,chiliz,88888,needs_review,,low,1,1.0000,,0,100.0,only 1 shared addresses (< 20)
 11,WAX,wax,,1,,wax,,needs_review,,low,0,0.0000,,0,100.0,name similarity only
-14,BNB Smart Chain (BEP20),bnb,56,1567,binance-smart-chain,binance-smart-chain,56,accepted,chain_id+overlap,high,1066,0.6803,base,13,100.0,
+14,BNB Smart Chain (BEP20),bnb,56,1568,binance-smart-chain,binance-smart-chain,56,accepted,chain_id+overlap,high,1067,0.6805,base,13,100.0,
 15,BNB Beacon Chain (BEP2),bnb,,3,binancecoin,binancecoin,,accepted,name+overlap,medium,3,1.0000,,0,100.0,small network: 3/3 addresses shared
 16,Solana,solana,,1410,solana,solana,,accepted,name+overlap,high,1242,0.8809,,0,100.0,
 17,Algorand,algorand,,1,,algorand,,needs_review,,low,0,0.0000,,0,100.0,name similarity only
@@ -13,7 +13,7 @@ cmc_platform_id,cmc_platform_name,cmc_platform_slug,cmc_chain_id,token_count,cg_
 19,HECO,htx-token,128,1,huobi-token,huobi-token,128,accepted,chain_id+overlap,high,1,1.0000,,0,100.0,
 20,Gnosis Chain,gnosis-gno,100,5,xdai,xdai,100,accepted,chain_id+overlap,high,5,1.0000,,0,100.0,
 21,Wanchain,wanchain,888,1,wanchain,wanchain,888,accepted,chain_id+overlap,high,1,1.0000,,0,100.0,
-24,Fantom,fantom,250,3,fantom,fantom,250,accepted,chain_id+overlap,high,3,1.0000,optimistic-ethereum,1,100.0,
+24,Fantom,fantom,250,3,fantom,fantom,250,accepted,chain_id+overlap,high,3,1.0000,base,1,100.0,
 25,Polygon,polygon-ecosystem-token,137,145,polygon-pos,polygon-pos,137,accepted,chain_id+overlap,high,97,0.6690,binance-smart-chain,1,100.0,
 26,KAIA,kaia,8217,13,klay-token,klay-token,8217,accepted,chain_id+overlap,high,12,0.9231,,0,100.0,
 27,Stellar,stellar,,6,stellar,stellar,,accepted,name+overlap,medium,5,0.8333,,0,100.0,small network: 5/6 addresses shared
@@ -27,17 +27,17 @@ cmc_platform_id,cmc_platform_name,cmc_platform_slug,cmc_chain_id,token_count,cg_
 41,Conflux,conflux-network,1030,5,conflux,conflux,1030,accepted,chain_id+overlap,high,4,0.8000,,0,100.0,
 42,Optimism,optimism-ethereum,10,11,optimistic-ethereum,optimistic-ethereum,10,accepted,chain_id+overlap,high,7,0.6364,base,3,100.0,
 43,KCC,kucoin-token,321,1,kucoin-community-chain,kucoin-community-chain,321,accepted,chain_id+overlap,high,1,1.0000,,0,100.0,
-47,Tron20,tron,,32,tron,tron,,accepted,name+overlap,high,22,0.6875,,0,100.0,
+47,Tron20,tron,,31,tron,tron,,accepted,name+overlap,high,21,0.6774,,0,100.0,
 48,Harmony,harmony,1666600000,2,harmony-shard-0,harmony-shard-0,1666600000,accepted,chain_id+overlap,high,2,1.0000,,0,100.0,
 50,Moonbeam,moonbeam,1284,1,moonbeam,moonbeam,1284,accepted,chain_id+overlap,high,1,1.0000,,0,100.0,
-51,Arbitrum,arbitrum,42161,142,arbitrum-one,arbitrum-one,42161,accepted,chain_id+overlap,high,121,0.8521,binance-smart-chain,2,100.0,
+51,Arbitrum,arbitrum,42161,143,arbitrum-one,arbitrum-one,42161,accepted,chain_id+overlap,high,122,0.8531,binance-smart-chain,2,100.0,
 55,XRP Ledger,xrp,,7,xrp,xrp,,accepted,name+overlap,medium,6,0.8571,,0,100.0,small network: 6/7 addresses shared
 56,Cosmos,cosmos,,1,,cosmos,,needs_review,,low,0,0.0000,,0,100.0,name similarity only
 57,Tezos,tezos,,1,,tezos,,needs_review,,low,1,1.0000,,0,100.0,only 1 shared addresses (< 20)
 59,IoTex,iotex,4689,2,iotex,iotex,4689,accepted,chain_id+overlap,high,2,1.0000,,0,100.0,
 60,Near,near-protocol,,13,near-protocol,near-protocol,,accepted,name+overlap,medium,12,0.9231,,0,100.0,small network: 12/13 addresses shared
 66,Ronin,ronin,,1,,ronin,2020,needs_review,,low,1,1.0000,,0,100.0,only 1 shared addresses (< 20)
-68,Cronos,cronos,25,30,cronos,cronos,25,accepted,chain_id+overlap,high,28,0.9333,ethereum,1,100.0,
+68,Cronos,cronos,25,30,cronos,cronos,25,accepted,chain_id+overlap,high,27,0.9000,ethereum,1,100.0,
 73,Kava,kava,2222,1,kava,kava,2222,accepted,chain_id+overlap,high,1,1.0000,,0,100.0,
 90,Osmosis,osmosis,,10,osmosis,osmosis,,accepted,name+overlap,medium,6,0.6000,cosmos,2,100.0,small network: 6/10 addresses shared
 92,Bitcichain,bitcicoin,,1,,Bitcichain,1907,needs_review,,low,1,1.0000,,0,100.0,only 1 shared addresses (< 20)
@@ -65,19 +65,19 @@ cmc_platform_id,cmc_platform_name,cmc_platform_slug,cmc_chain_id,token_count,cg_
 194,Starknet,starknet-token,,1,,starknet,,needs_review,,low,0,0.0000,,0,100.0,name similarity only
 195,Mantle,mantle,5000,4,mantle,mantle,5000,accepted,chain_id+overlap,high,4,1.0000,base,1,100.0,
 198,Linea,linea,59144,5,linea,linea,59144,accepted,chain_id+overlap,high,5,1.0000,ethereum,1,100.0,
-199,Base,base,8453,371,base,base,8453,accepted,chain_id+overlap,high,339,0.9137,ethereum,4,100.0,
+199,Base,base,8453,369,base,base,8453,accepted,chain_id+overlap,high,337,0.9133,ethereum,4,100.0,
 204,Manta Pacific,manta-network,169,1,manta-pacific,manta-pacific,169,accepted,chain_id+overlap,high,1,1.0000,,0,100.0,
 205,Scroll,scroll,534352,1,scroll,scroll,534352,accepted,chain_id+overlap,high,1,1.0000,,0,100.0,
 208,ZKFair,zkfair,,1,,zkfair,,needs_review,,low,0,0.0000,,0,100.0,name similarity only
 209,Beam,onbeam,4337,1,beam,beam,4337,accepted,chain_id+overlap,high,1,1.0000,,0,100.0,
-210,Blast,blast,81457,2,blast,blast,81457,accepted,chain_id+overlap,high,2,1.0000,scroll,1,100.0,
+210,Blast,blast,81457,2,blast,blast,81457,accepted,chain_id+overlap,high,2,1.0000,base,1,100.0,
 212,Merlin,merlin-chain,4200,1,merlin-chain,merlin-chain,4200,accepted,chain_id+overlap,high,1,1.0000,,0,100.0,
 213,Atomicals-ARC20,bitcoin,,1,,,,unmapped,,,0,0.0000,,0,0.0,
 216,X Layer,okb,196,42,x-layer,x-layer,196,accepted,chain_id+overlap,high,27,0.6429,monad,5,100.0,
 219,Runes,bitcoin,,4,,,,unmapped,,,0,0.0000,,0,0.0,
 226,Sei v2,sei,1329,1,sei-v2,sei-v2,1329,accepted,chain_id+overlap,high,1,1.0000,,0,100.0,
 228,Metal,metal,,1,,metal-l2,,needs_review,,low,0,0.0000,,0,100.0,name similarity only
-231,Cronos zkEVM Mainnet,cronos,388,2,cronos-zkevm,cronos-zkevm,388,accepted,chain_id+overlap,high,2,1.0000,,0,100.0,
+231,Cronos zkEVM Mainnet,cronos,388,1,cronos-zkevm,cronos-zkevm,388,accepted,chain_id+overlap,high,1,1.0000,,0,100.0,
 232,Chiliz Chain,chiliz,88888,31,chiliz,chiliz,88888,accepted,chain_id+overlap,high,30,0.9677,,0,100.0,
 236,Hyperliquid,hyperliquid,,4,hyperliquid,hyperliquid,,accepted,name+overlap,medium,3,0.7500,,0,100.0,small network: 3/4 addresses shared
 237,Sonic,sonic,146,9,sonic,sonic,146,accepted,chain_id+overlap,high,9,1.0000,,0,100.0,
@@ -97,7 +97,7 @@ cmc_platform_id,cmc_platform_name,cmc_platform_slug,cmc_chain_id,token_count,cg_
 279,Katana,katana-network,747474,4,katana,katana,747474,accepted,chain_id+overlap,high,4,1.0000,,0,100.0,
 284,Krown,krown-network,1983,1,krown-network,krown-network,1983,accepted,chain_id+overlap,high,1,1.0000,,0,100.0,
 291,Tempo,tempo,4217,1,,tempo,,needs_review,,low,0,0.0000,,0,100.0,name similarity only
-296,Anubis,anubis,6714,9,anubis,anubis,6714,accepted,chain_id,medium,1,0.1111,ethereum,1,100.0,overlap favours ethereum (1) but too weakly to override the chain ID
+296,Anubis,anubis,6714,10,anubis,anubis,6714,accepted,chain_id,medium,1,0.1000,ethereum,1,100.0,overlap favours ethereum (1) but too weakly to override the chain ID
 300,Robinhood Chain,robinhood-placeholder,4663,203,robinhood,robinhood,4663,accepted,chain_id+overlap,high,195,0.9606,,0,100.0,
 301,Arc,arc-token,5042,5,arc,arc,5042,accepted,chain_id+overlap,high,4,0.8000,,0,100.0,
 425,Elysium,kinetiq,99901,2,elysium-kinetiq,elysium-kinetiq,99901,accepted,chain_id+overlap,high,2,1.0000,,0,100.0,
