@@ -2,6 +2,41 @@
 
 One section per run that changed the published mappings.
 
+## 2026-12-25
+
++5 new, -19 removed, ~0 changed
+
+### New mappings (5)
+
+- `9720` LAT (PlatON) → `platon-network`
+- `15893` RBC (Ruby Coin) → `ruby-coin`
+- `26832` HACHI (Hachi) → `hachi`
+- `34972` KEKIUS (Kekius Maximus (kekiusmaximus.wtf)) → `kekius-maximus-3`
+- `43102` DYPE (DYPE (dype.global)) → `dype-2`
+
+### Removed mappings (19)
+
+- `1503` JUP (Jupiter) → `jupiter`
+- `4258` XTM (MinoTari (Tari L1)) → `minotari`
+- `7087` DEGO (Dego Finance) → `dego-finance`
+- `8715` TARA (Taraxa) → `taraxa`
+- `12418` WJXN (Jax.Network) → `jax-network`
+- `20508` SHINJI (Shinjiru Inu V2) → `shinjiru-inu`
+- `28117` OMT (Oracle Meta Technologies) → `oracle-meta-technologies`
+- `31313` PROOF (PROOF) → `proof-platform`
+- `32170` TOWELI (Towelie) → `towelie`
+- `33494` FORU (ForU AI) → `foru-ai`
+- `33842` SINK (Let that sink in) → `let-that-sink-in`
+- `35966` GMON (Magma) → `magma-staked-monad`
+- `36727` PRFI (PrimeFi) → `primefi`
+- `36940` KNCH (KAANCH NETWORK) → `kaanch-network`
+- `38208` BABYU (BabyUnicorn) → `babyunicorn`
+- `39650` GPST (GPStarter) → `gpstarter`
+- `42554` BUDc (Anheuser-Busch InBev SA/NV Tokenized Stock (Coinbase)) → `anheuser-busch-inbev-sa-nv-coinbase-tokenized-stock`
+- `42645` UHI (Universal High Income) → `universal-high-income-4`
+- `42805` DYPE (DYPE) → `dype-2`
+
+
 ## 2026-12-24
 
 +14 new, -9 removed, ~2 changed
