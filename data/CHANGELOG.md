@@ -2,6 +2,30 @@
 
 One section per run that changed the published mappings.
 
+## 2026-12-26
+
++1 new, -8 removed, ~1 changed
+
+### New mappings (1)
+
+- `43101` OFT (OFF THE FEED TOKEN) → `off-the-feed-token`
+
+### Removed mappings (8)
+
+- `11563` AIRI (aiRight) → `airight`
+- `14843` SPIN (Spintop) → `spintop`
+- `25092` KEVIN (KEVIN) → `kevin-3`
+- `30423` BABYCAT (Baby Cat) → `baby-cat`
+- `31929` NCAT (Neuracat) → `neuracat`
+- `33286` VOLT (VOLT.WIN) → `volt-win`
+- `35279` $LIMBO (Limbo) → `limbo`
+- `40771` LUNR (Intuitive Machines Tokenized Stock (Robinhood)) → `intuitive-machines-robinhood-tokenized-stock`
+
+### Confidence / method / flag changes (1)
+
+- `43102` flags: many_to_one|name_mismatch → many_to_one
+
+
 ## 2026-12-25
 
 +5 new, -19 removed, ~0 changed
