@@ -2,6 +2,39 @@
 
 One section per run that changed the published mappings.
 
+## 2026-12-27
+
++4 new, -14 removed, ~1 changed
+
+### New mappings (4)
+
+- `1503` JUP (Jupiter) → `jupiter`
+- `28945` CC (CC) → `ccqkl`
+- `30764` CONDO (CONDO) → `condo`
+- `36754` YETI (YETI) → `yeti-2`
+
+### Removed mappings (14)
+
+- `2136` ATL (ATLANT) → `atlantis-2`
+- `8245` HYDRA (Hydra) → `hydra`
+- `11566` ASH (ASH) → `ash`
+- `12131` FRTS (Fruits) → `fruits`
+- `21416` LBLOCK (Lucky Block v2) → `lucky-block`
+- `31314` KANG (Kangamoon) → `kangamoon`
+- `31522` SPURDO (SPURDO) → `spurdo-on-eth`
+- `31679` MAGADOGE (MAGA DOGE) → `maga-doge`
+- `32964` TBULL (Tron Bull) → `tron-bull-coin`
+- `35303` $SYMP (Sympson AI) → `sympson-ai`
+- `35578` BOOK (Book of Binance) → `book-of-binance`
+- `37289` $OWO (OWO) → `owo`
+- `38196` BABYWLFI (Baby World Liberty Financial) → `baby-world-liberty-financial`
+- `39878` KUVI (Kuvi) → `kuvi`
+
+### Confidence / method / flag changes (1)
+
+- `33211` flags: - → many_to_one
+
+
 ## 2026-12-26
 
 +1 new, -8 removed, ~1 changed
