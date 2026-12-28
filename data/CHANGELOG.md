@@ -2,6 +2,37 @@
 
 One section per run that changed the published mappings.
 
+## 2026-12-28
+
++6 new, -10 removed, ~1 changed
+
+### New mappings (6)
+
+- `4258` XTM (MinoTari (Tari L1)) → `minotari`
+- `5198` CTC (CTC) → `creditcoin-2`
+- `38878` ATONE (AtomOne) → `atomone`
+- `39678` ARSE (ARSe Digital) → `arse-digital`
+- `43104` TRONX (Tron xStock) → `tron-xstock`
+- `43114` IQQc (iShares Nasdaq 100 Tokenized ETF (Coinbase)) → `ishares-nasdaq-100-etf-coinbase-tokenized-stock`
+
+### Removed mappings (10)
+
+- `1503` JUP (Jupiter) → `jupiter`
+- `11556` ZOO (CryptoZoo  (new)) → `cryptozoo`
+- `24543` PER (Perproject) → `per-project`
+- `29263` USDC+ (Overnight USDC+) → `usdc-plus-overnight`
+- `30764` CONDO (CONDO) → `condo`
+- `31317` MEOW (MeowCat) → `meowcat-2`
+- `31637` PRICK (Pickle Rick) → `prick`
+- `33901` AIPO (Aipocalypto) → `aipocalypto`
+- `38313` MOONCAT (Mooncat) → `mooncat`
+- `40721` CCL (Carnival Corporation Tokenized Stock (Robinhood)) → `carnival-corporation-robinhood-tokenized-stock`
+
+### Confidence / method / flag changes (1)
+
+- `24302` flags: - → many_to_one
+
+
 ## 2026-12-27
 
 +4 new, -14 removed, ~1 changed
