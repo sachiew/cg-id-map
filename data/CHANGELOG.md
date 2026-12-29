@@ -2,6 +2,31 @@
 
 One section per run that changed the published mappings.
 
+## 2026-12-29
+
++2 new, -7 removed, ~2 changed
+
+### New mappings (2)
+
+- `23637` JADE (DeFi Kingdoms JADE) → `jade`
+- `35578` BOOK (Book of Binance) → `book-of-binance`
+
+### Removed mappings (7)
+
+- `4258` XTM (MinoTari (Tari L1)) → `minotari`
+- `34881` TEMA (Tema) → `tema`
+- `35331` AGIXBT (AGIXBT by Virtuals) → `agixbt-by-virtuals`
+- `39109` XNT (Neptune) → `neptune-privacy`
+- `39606` PETAH (ピータさん) → `petah`
+- `40165` PYPLx (PayPal tokenized stock (xStock)) → `paypal-xstock`
+- `42589` SANc (Banco Santander, S.A. Tokenized Stock (Coinbase)) → `banco-santander-s-a-coinbase-tokenized-stock`
+
+### Confidence / method / flag changes (2)
+
+- `24302` flags: many_to_one → -
+- `33211` flags: many_to_one → -
+
+
 ## 2026-12-28
 
 +6 new, -10 removed, ~1 changed
