@@ -1,15 +1,15 @@
 # CMC → CoinGecko mapping report
 
-Generated: 2026-12-29T11:14:19Z
+Generated: 2026-12-30T10:53:51Z
 
 ## Match rate
 
 | scope | accepted |
 |---|---:|
-| all | 5903/7610 (77.57%) |
+| all | 5896/7603 (77.55%) |
 | top 100 by CMC rank | 100/100 (100.00%) |
-| top 1,000 by CMC rank | 978/1000 (97.80%) |
-| top 5,000 by CMC rank | 4434/5000 (88.68%) |
+| top 1,000 by CMC rank | 979/1000 (97.90%) |
+| top 5,000 by CMC rank | 4422/5000 (88.44%) |
 
 ## Gold set
 
@@ -22,18 +22,18 @@ Precision: 34/34 (100.0%)
 
 | value | count |
 |---|---:|
-| accepted | 5903 |
-| unmatched | 1103 |
-| ambiguous | 482 |
+| accepted | 5896 |
+| unmatched | 1104 |
+| ambiguous | 481 |
 | flagged | 122 |
 
 ### By method
 
 | value | count |
 |---|---:|
-| matched_contract | 5297 |
+| matched_contract | 5288 |
 | matched_name_symbol | 511 |
-| matched_name_price | 53 |
+| matched_name_price | 55 |
 | matched_contract_other_network | 40 |
 | override | 2 |
 
@@ -41,8 +41,8 @@ Precision: 34/34 (100.0%)
 
 | value | count |
 |---|---:|
-| high | 5810 |
-| medium | 93 |
+| high | 5801 |
+| medium | 95 |
 
 ### By flag
 

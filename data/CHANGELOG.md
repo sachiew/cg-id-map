@@ -2,6 +2,38 @@
 
 One section per run that changed the published mappings.
 
+## 2026-12-30
+
++5 new, -12 removed, ~1 changed
+
+### New mappings (5)
+
+- `16121` WHALE (White Whale) → `whale-4`
+- `37338` TAC (TAC Protocol) → `tac`
+- `39109` XNT (Neptune) → `neptune-privacy`
+- `39615` META (Meta Platforms Tokenized Stock (Hyperliquid)) → `meta-platforms-dinari-tokenized-stock`
+- `43129` 2027 (2027) → `2027-token`
+
+### Removed mappings (12)
+
+- `8365` CWS (Seascape Crowns) → `crowns`
+- `9720` LAT (PlatON) → `platon-network`
+- `11690` BSTS (Magic Beasties) → `magic-beasties`
+- `13039` ZKL (zkLink) → `zklink`
+- `27358` ARCH (Archway) → `archway`
+- `29212` MCN (MCN Blockchain) → `mcncoin`
+- `29551` EVR (Evernode) → `evernode`
+- `29890` NFE (Edu3Labs) → `edu3labs`
+- `33012` LUCI (LUCI) → `luci`
+- `36720` FLY (Fly.trade) → `fly-2`
+- `39059` BXE (BANX Network) → `banxchange`
+- `41992` SOLI (SOLI COIN (solicoin.ai)) → `soli-coin-2`
+
+### Confidence / method / flag changes (1)
+
+- `4206` match_method: matched_contract → matched_name_symbol
+
+
 ## 2026-12-29
 
 +2 new, -7 removed, ~2 changed
