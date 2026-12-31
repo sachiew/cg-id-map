@@ -2,6 +2,38 @@
 
 One section per run that changed the published mappings.
 
+## 2026-12-31
+
++9 new, -12 removed, ~0 changed
+
+### New mappings (9)
+
+- `1503` JUP (Jupiter) → `jupiter`
+- `9720` LAT (PlatON) → `platon-network`
+- `16386` MEB (Meblox Protocol) → `meblox-protocol`
+- `21733` SUDO (sudoswap) → `sudoswap`
+- `33927` DANNY (Degen Danny) → `degen-danny`
+- `34286` YELPE (Yellow Pepe) → `yellow-pepe`
+- `36614` GPT (Gold Park) → `gold-park`
+- `39014` DFTV (DeFiance Media) → `defiance-media`
+- `39625` HOOD (Robinhood Tokenized Stock (Hyperliquid)) → `robinhood-dinari-tokenized-stock`
+
+### Removed mappings (12)
+
+- `7618` ALPA (Alpaca City) → `alpaca`
+- `7813` BAC (Basis Cash) → `basis-cash`
+- `11021` CO (Corite) → `corite`
+- `15893` RBC (Ruby Coin) → `ruby-coin`
+- `17479` MART (Artmeta) → `artmeta`
+- `22680` DINO (DinoLFG) → `dinolfg`
+- `28639` BAZED (Bazed Games) → `bazed-games`
+- `33596` SLOP (Slop) → `slop`
+- `35260` REM (Real Estate Metaverse) → `rem-token`
+- `37338` TAC (TAC Protocol) → `tac`
+- `40819` TAOT (The America Only Token) → `the-america-only-token`
+- `42988` LIQUIDV (LiquidV) → `liquidv`
+
+
 ## 2026-12-30
 
 +5 new, -12 removed, ~1 changed
