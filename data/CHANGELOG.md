@@ -2,6 +2,29 @@
 
 One section per run that changed the published mappings.
 
+## 2027-01-01
+
++2 new, -10 removed, ~0 changed
+
+### New mappings (2)
+
+- `15893` RBC (Ruby Coin) → `ruby-coin`
+- `32799` FUELX (Fuel) → `devour-2`
+
+### Removed mappings (10)
+
+- `2475` GRLC (Garlicoin) → `garlicoin`
+- `12058` LIGHT (Light DeFi) → `light-defi`
+- `12398` SNFT (Spain National) → `spain-national-fan-token`
+- `16121` WHALE (White Whale) → `whale-4`
+- `21733` SUDO (sudoswap) → `sudoswap`
+- `34251` FLOWER (FlowerAI) → `flowerai`
+- `36103` NAILONG (Nailong) → `nailong`
+- `37075` RICH (GET RICH QUICK) → `get-rich-quick`
+- `39926` IMOUT (I AM OUT) → `i-am-out`
+- `42541` IMD6900 (Identity.md 6900) → `identity-md-6900`
+
+
 ## 2026-12-31
 
 +9 new, -12 removed, ~0 changed
