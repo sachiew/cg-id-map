@@ -2,6 +2,29 @@
 
 One section per run that changed the published mappings.
 
+## 2027-01-02
+
++3 new, -9 removed, ~0 changed
+
+### New mappings (3)
+
+- `19205` SIFU (Sifu Vision) → `sifu-vision-2`
+- `37338` TAC (TAC Protocol) → `tac`
+- `43133` SX3 (SX3 Protocol) → `sx3protocol`
+
+### Removed mappings (9)
+
+- `12042` SYP (Sypool) → `sypool`
+- `15893` RBC (Ruby Coin) → `ruby-coin`
+- `28363` SHRAP (Shrapnel) → `shrapnel-2`
+- `28909` CKBTC (Chain-key Bitcoin) → `chain-key-bitcoin`
+- `35439` MXNA (Dark Machine) → `machina`
+- `35779` CONAN (Conan) → `conan-meme`
+- `36228` GLDS (Glades) → `glades`
+- `41984` SHRUB (Lil' Shrub) → `lil-shrub`
+- `42531` MSTU (T-Rex 2X Long MSTR Daily Target ETF (Derivatives)) → `t-rex-2x-long-mstr-daily-target-etf-dinari-tokenized-etf`
+
+
 ## 2027-01-01
 
 +2 new, -10 removed, ~0 changed
